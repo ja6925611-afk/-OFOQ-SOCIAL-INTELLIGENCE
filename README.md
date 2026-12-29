@@ -12,6 +12,11 @@ Arabic-first social intelligence and Telegram analytics platform focused on lawf
 - Produce source-linked reports and CSV/JSON exports.
 - Run background jobs with retries, audit logs, and configurable retention.
 
+## Research references
+
+- [OSINT tools reference: YouTube, Facebook and trend discovery](docs/OSINT-TOOLS-REFERENCE.md) — curated links and a responsible workflow for public trend research.
+- Original source: https://github.com/cipher387/osint_stuff_tool_collection
+
 ## Privacy and responsible use
 
 - No account compromise, credential theft, session hijacking, or bypassing access controls.
@@ -34,7 +39,7 @@ Arabic-first social intelligence and Telegram analytics platform focused on lawf
 backend/       API, domain services, ingestion and analytics
 frontend/      Arabic RTL dashboard
 tests/         automated tests
-docs/          architecture, setup and operations
+docs/          architecture, setup, research references and operations
 .env.example  documented environment variables (no secrets)
 docker-compose.yml
 ```
@@ -52,7 +57,7 @@ docker-compose.yml
 
 ## Current status
 
-This README documents the intended foundation. Features are not considered implemented until code and tests demonstrate them. No live Telegram collection is claimed at this stage.
+This README documents the intended foundation. Features are not considered implemented until code and tests demonstrate them. No live Telegram collection is claimed at this stage. The OSINT reference document is a curated link list; it does not claim that integrations or trend monitoring are implemented.
 
 ## License
 
