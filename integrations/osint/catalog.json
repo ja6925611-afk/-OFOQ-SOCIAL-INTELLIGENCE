@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "generated_from": {
+    "repository": "https://github.com/cipher387/osint_stuff_tool_collection",
+    "ref": "main",
+    "commit": "e76e079760694a0ca390e9d17e0e4ee2a217c8bf",
+    "upstream_license": "GPL-3.0",
+    "checked_at": "2026-12-29",
+    "note": "Curated link registry. Listing does not imply ownership, endorsement, availability, safety, or free access."
+  },
+  "usage_scope": "Publicly accessible content and lawful trend research only. No private-profile access, login bypass, credential/session collection, or personal deanonymization.",
+  "tools": [
+    {
+      "id": "videosearch",
+      "category": "youtube_discovery",
+      "name": "VideoSearch.io",
+      "url": "https://videosearch.io/",
+      "mode": "external_link",
+      "cost": "verify_before_use",
+      "capability": "Cross-platform public video search."
+    },
+    {
+      "id": "youtube_channel_search",
+      "category": "youtube_discovery",
+      "name": "YouTube Channel Search",
+      "url": "https://tools.digitalmethods.net/netvizz/youtube/mod_channels_search.php",
+      "mode": "external_link",
+      "cost": "verify_before_use",
+      "capability": "Search channels by keywords and creation date; verify current operation."
+    },
+    {
+      "id": "channelcrawler",
+      "category": "youtube_discovery",
+      "name": "YouTube Channel Crawler",
+      "url": "https://channelcrawler.com/",
+      "mode": "external_link",
+      "cost": "verify_before_use",
+      "capability": "Discover channels using channel metadata and category filters."
+    },
+    {
+      "id": "quick_youtube_search",
+      "category": "youtube_discovery",
+      "name": "Quick YouTube Advanced Search",
+      "url": "https://playlists.at/youtube/search/",
+      "mode": "external_link",
+      "cost": "verify_before_use",
+      "capability": "Build advanced YouTube searches."
+    },
+    {
+      "id": "filmot",
+      "category": "youtube_transcripts",
+      "name": "Filmot",
+      "url": "https://filmot.com/",
+      "mode": "external_link",
+      "cost": "verify_before_use",
+      "capability": "Search publicly available YouTube captions and transcripts."
+    },
+    {
+      "id": "youtube_transcript_api",
+      "category": "youtube_transcripts",
+      "name": "youtube-transcript-api",
+      "url": "https://github.com/jdepoix/youtube-transcript-api",
+      "mode": "external_project",
+      "cost": "software_license_and_platform_limits_apply",
+      "capability": "Retrieve available captions for a video; not a general YouTube search API."
+    },
+    {
+      "id": "youtube_whisperer",
+      "category": "youtube_transcripts",
+      "name": "YouTube Whisperer",
+      "url": "https://huggingface.co/spaces/jeffistyping/Youtube-Whisperer",
+      "mode": "external_link",
+      "cost": "verify_space_quota",
+      "capability": "Transcription workflow; verify current Space availability and quota."
+    },
+    {
+      "id": "channelgpt",
+      "category": "youtube_analysis",
+      "name": "ChannelGPT",
+      "url": "https://github.com/a2ashraf/ChannelGPT/",
+      "mode": "external_project",
+      "cost": "self_hosting_costs_apply",
+      "capability": "Self-hosted channel-video transcription and knowledge-base workflow."
+    },
+    {
+      "id": "youtube_comments_analyze",
+      "category": "youtube_engagement",
+      "name": "YouTube Comments Analyze",
+      "url": "https://tools.digitalmethods.net/netvizz/youtube/mod_video_info.php",
+      "mode": "external_link",
+      "cost": "verify_before_use",
+      "capability": "Explore public video/comment metadata; verify current operation and platform rules."
+    },
+    {
+      "id": "fb_search",
+      "category": "facebook_public_search",
+      "name": "Facebook Search by Sowdust",
+      "url": "https://sowdust.github.io/fb-search/",
+      "mode": "external_link",
+      "cost": "verify_before_use",
+      "capability": "Construct searches for publicly accessible Facebook posts and pages."
+    },
+    {
+      "id": "fb_posts_apify",
+      "category": "facebook_public_posts",
+      "name": "Facebook Latest Posts Scraper (Apify)",
+      "url": "https://console.apify.com/actors/EtZ9lsiipPgKrQIi6",
+      "mode": "external_service",
+      "cost": "paid_or_quota_check_required",
+      "capability": "Third-party collection of public page posts and engagement fields; use only where permitted."
+    },
+    {
+      "id": "fb_comments_apify",
+      "category": "facebook_public_comments",
+      "name": "Facebook Latest Comments Scraper (Apify)",
+      "url": "https://console.apify.com/actors/w8bYllu7Jq18uWz99",
+      "mode": "external_service",
+      "cost": "paid_or_quota_check_required",
+      "capability": "Third-party public-post comment extraction; use only where permitted."
+    },
+    {
+      "id": "meta_ads_library",
+      "category": "facebook_ad_trends",
+      "name": "Meta Ads Library",
+      "url": "https://www.facebook.com/ads/library/",
+      "mode": "official_public_portal",
+      "cost": "public_portal_check",
+      "capability": "Research public advertisements and creative patterns."
+    },
+    {
+      "id": "google_trends",
+      "category": "keyword_trends",
+      "name": "Google Trends",
+      "url": "https://trends.google.com/trends/",
+      "mode": "external_link",
+      "cost": "public_portal_check",
+      "capability": "Compare relative search interest over time and region."
+    },
+    {
+      "id": "keywordtool",
+      "category": "keyword_trends",
+      "name": "Keyword Tool",
+      "url": "https://keywordtool.io/search/keywords/",
+      "mode": "external_service",
+      "cost": "free_tier_and_paid_limits_check",
+      "capability": "Keyword suggestions for multiple platforms."
+    },
+    {
+      "id": "yandex_wordstat",
+      "category": "keyword_trends",
+      "name": "Yandex Wordstat",
+      "url": "https://wordstat.yandex.ru/",
+      "mode": "external_link",
+      "cost": "account_and_region_limits_check",
+      "capability": "Keyword demand estimates within Yandex."
+    },
+    {
+      "id": "pytrends",
+      "category": "keyword_trends",
+      "name": "PyTrends",
+      "url": "https://github.com/GeneralMills/pytrends",
+      "mode": "external_project",
+      "cost": "unofficial_interface_rate_limits_apply",
+      "capability": "Python library for Google Trends data; unofficial and may break."
+    },
+    {
+      "id": "keyword_people_use",
+      "category": "keyword_trends",
+      "name": "KeywordsPeopleUse",
+      "url": "https://keywordspeopleuse.com/",
+      "mode": "external_service",
+      "cost": "verify_before_use",
+      "capability": "Discover questions and autocomplete phrases around keywords."
+    }
+  ]
+}
