@@ -15,6 +15,8 @@ Arabic-first social intelligence and Telegram analytics platform focused on lawf
 ## Research references
 
 - [OSINT tools reference: YouTube, Facebook and trend discovery](docs/OSINT-TOOLS-REFERENCE.md) — curated links and a responsible workflow for public trend research.
+- [Cipher387 OSINT catalogue integration](docs/OSINT-INTEGRATION.md) — integration scope, adapter contract, status and safety/cost gates.
+- [Machine-readable OSINT tool catalogue](integrations/osint/catalog.json) — structured registry for selected YouTube, Facebook and keyword-trend resources.
 - Original source: https://github.com/cipher387/osint_stuff_tool_collection
 
 ## Privacy and responsible use
@@ -57,7 +59,7 @@ docker-compose.yml
 
 ## Current status
 
-This README documents the intended foundation. Features are not considered implemented until code and tests demonstrate them. No live Telegram collection is claimed at this stage. The OSINT reference document is a curated link list; it does not claim that integrations or trend monitoring are implemented.
+This README documents the intended foundation. Features are not considered implemented until code and tests demonstrate them. No live Telegram collection is claimed at this stage. The OSINT reference and catalogue are discovery integrations only. Live API adapters, scheduled collection, database persistence and trend monitoring are not implemented yet.
 
 ## License
 
